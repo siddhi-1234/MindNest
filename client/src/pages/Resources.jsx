@@ -131,7 +131,7 @@ const Resources = () => {
     },
   ];
 
-  // Written wellness guides covering stress reduction techniques and sleep habits
+
   const articles = [
     {
       id: 1,
@@ -368,8 +368,8 @@ const Resources = () => {
                 navigate(cat.path);
               }}
               className={`flex items-center gap-2 px-4 md:px-6 py-2 rounded-full text-sm font-medium transition-all whitespace-nowrap ${activeCategory === cat.name
-                  ? "bg-blue-600 text-white shadow-lg shadow-blue-900/50"
-                  : "bg-[#1E293B] text-gray-300 hover:bg-gray-700 border border-gray-700"
+                ? "bg-blue-600 text-white shadow-lg shadow-blue-900/50"
+                : "bg-[#1E293B] text-gray-300 hover:bg-gray-700 border border-gray-700"
                 }`}
             >
               {cat.icon && <cat.icon className="w-4 h-4" />}
@@ -506,8 +506,8 @@ const Resources = () => {
             <div className="flex items-center gap-3 mb-6 relative z-10">
               <div
                 className={`p-2 rounded-lg transition-colors ${isPlaying
-                    ? "bg-green-500/20 text-green-400"
-                    : "bg-blue-600/20 text-blue-500"
+                  ? "bg-green-500/20 text-green-400"
+                  : "bg-blue-600/20 text-blue-500"
                   }`}
               >
                 {isPlaying ? (
@@ -532,8 +532,8 @@ const Resources = () => {
                   key={i}
                   onClick={() => handleSongClick(song)}
                   className={`flex items-center gap-3 group cursor-pointer p-2 rounded-lg transition border ${currentSong?.title === song.title
-                      ? "bg-blue-600/20 border-blue-500/50"
-                      : "hover:bg-gray-700/50 border-transparent"
+                    ? "bg-blue-600/20 border-blue-500/50"
+                    : "hover:bg-gray-700/50 border-transparent"
                     }`}
                 >
                   {/* Track album cover with play/pause overlay */}
@@ -557,8 +557,8 @@ const Resources = () => {
                   <div className="flex-1 min-w-0">
                     <h4
                       className={`text-sm font-bold truncate ${currentSong?.title === song.title
-                          ? "text-blue-400"
-                          : "text-gray-200"
+                        ? "text-blue-400"
+                        : "text-gray-200"
                         }`}
                     >
                       {song.title}
