@@ -131,7 +131,7 @@ const Resources = () => {
     },
   ];
 
-
+  // Written wellness guides covering stress reduction techniques and sleep habits
   const articles = [
     {
       id: 1,
