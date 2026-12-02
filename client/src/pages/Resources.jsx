@@ -178,7 +178,7 @@ const Resources = () => {
   ];
 
   return (
-    // Outer page container with dark theme background
+
     <div className="min-h-screen bg-[#0F172A] text-gray-200 font-sans relative">
       {/* ================= HIDDEN AUDIO PLAYER ================= */}
       {/* Native HTML audio element managed via audioRef */}
